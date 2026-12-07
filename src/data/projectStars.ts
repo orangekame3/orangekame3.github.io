@@ -1,5 +1,5 @@
 export const githubStars: Record<string, number | null> = {
-  'future-architect/tftarget': 276,
+  'future-architect/tftarget': 275,
   'oqtopus-team/device-gateway': 12,
   'oqtopus-team/oqtopus-cloud': 175,
   'oqtopus-team/qdash': 55,
